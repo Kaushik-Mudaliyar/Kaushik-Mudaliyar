@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Kaushik 👋
 
-<!--
-**Kaushik-Mudaliyar/Kaushik-Mudaliyar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer  
+🚀 Passionate about building scalable web applications  
 
-Here are some ideas to get you started:
+## Tech Stack
+- JavaScript
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Appwrite
+- Cloudinary
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🔹 VideoTube Backend – YouTube-like backend API  
+🔹 Blog App – Blogging platform using React & Appwrite  
+
+
+## Currently Learning
+- Advanced Backend Architecture
+- System Design
+- Scalable APIs
+
+## Connect With Me
+- Linkedin: (www.linkedin.com/in/kaushik-mudaliyar)
