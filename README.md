@@ -13,8 +13,8 @@
 - Cloudinary
 
 ## Projects
+🔹 DevNest Blog App – Blogging platform using MERN Stack  
 🔹 VideoTube Backend – YouTube-like backend API  
-🔹 Blog App – Blogging platform using React & Appwrite  
 
 
 ## Currently Learning
