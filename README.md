@@ -14,7 +14,7 @@
 
 ## Projects
 🔹 DevNest Blog App – Blogging platform using MERN Stack  
-🔹 Youtube Backend Clone API – YouTube-like backend API  
+🔹 Videotube Backend API – YouTube-like backend API  
 
 
 ## Currently Learning
